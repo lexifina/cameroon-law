@@ -11,7 +11,7 @@
 "- every person shall have the right to settle in any place and to move about freely, subject to the statutory provisions concerning public law and order, security and tranquillity;",
 "- the home is inviolate. No search may be conducted except by virtue of the law;",
 "- the privacy of all correspondence is inviolate. No interference may be allowed except by virtue of decisions emanating from the Judicial Power;",
-"- No person may be compelled to do what the law does not prescribe;",
+"- no person may be compelled to do what the law does not prescribe;",
 "- no person may be prosecuted, arrested or detained, except in the cases and according to the manner determined by law;",
 "- the law may not have retrospective effect. No person may be judged and punished, except by virtue of a law enacted and published before the offence committed;",
 "- the law shall ensure the right of every person to a fair hearing before the courts;",
@@ -39,8 +39,7 @@
 "(4) Its motto shall be «Peace-Work-Fatherland».",
 "(5) Its flag shall be three equal vertical stripes of green, red and yellow charged with one gold star in the centre of the red stripe.",
 "(6) Its national anthem shall be «O Cameroon, Cradle of our Forefathers».",
-"(7) The seal of the Republic of Cameroon shall be a circular medallion in bas-relief, 46 millimetres in diameter, bearing on the obverse and in the centre the head of girl in profile turned to the dexter towards a coffee branch with two leaves and flanked on the sinister by five cocoa pods, with the French words «République du Cameroun» inscribed below the upper edge and the national motto «Paix-Travail-Patrie» inscribed above the lower edge; on the reverse and in the centre the coat of arms of the Republic of Cameroon, with the English words «Republic of Cameroon» inscribed beneath the upper edge and the national motto «Peace-Work-Fatherland» inscribed above the lower edge. The coat of arms of the Republic of Cameroon shall be an escutcheon surmounted chief by the legend «Republic of Cameroon» and supported by two crossed fasces with the motto «Peace-Work-Fatherland» base. The escutcheon shall be composed of a star on a field vent and triangle gules,",
-"- charged with the geographical outline of Cameroon azure, and surcharged with the sword and scales of justice sable.",
+"(7) The seal of the Republic of Cameroon shall be a circular medallion in bas-relief, 46 millimetres in diameter, bearing on the obverse and in the centre the head of girl in profile turned to the dexter towards a coffee branch with two leaves and flanked on the sinister by five cocoa pods, with the French words «République du Cameroun» inscribed below the upper edge and the national motto «Paix-Travail-Patrie» inscribed above the lower edge; on the reverse and in the centre the coat of arms of the Republic of Cameroon, with the English words «Republic of Cameroon» inscribed beneath the upper edge and the national motto «Peace-Work-Fatherland» inscribed above the lower edge. The coat of arms of the Republic of Cameroon shall be an escutcheon surmounted chief by the legend «Republic of Cameroon» and supported by two crossed fasces with the motto «Peace-Work-Fatherland» base. The escutcheon shall be composed of a star on a field vent and triangle gules, charged with the geographical outline of Cameroon azure, and surcharged with the sword and scales of justice sable.",
 "(8) The Capital of the Republic of Cameroon shall be Yaounde."
 ],
 "2": [
@@ -122,7 +121,8 @@
 "- be addressed by or receive a message from the President of the Republic;",
 "- receive the oath of members of the Constitutional Council;",
 "- take a decision on a draft or proposed constitutional amendment. When Parliament meets in congress, the Bureau of the National Assembly shall preside over the proceedings.",
-"(5) No person shall be member of both the National Assembly and the Senate. i (6) The conditions for the election of members of the National Assembly and of the Senate, as well as the immunities, ineligibilities, incompatibilities, allowances and privileges of the members of Parliament shall be determined by law."
+"(5) No person shall be member of both the National Assembly and the Senate.",
+"(6) The conditions for the election of members of the National Assembly and of the Senate, as well as the immunities, ineligibilities, incompatibilities, allowances and privileges of the members of Parliament shall be determined by law."
 ],
 "15": [
 "(1) The National Assembly shall comprise 180 (one hundred and eighty) members elected by direct and secret universal suffrage for a five-year term of office. The number of members of the National Assembly may be modified by law.",
@@ -148,7 +148,7 @@
 "(a) All private members’ bills and amendments which, if passed, would result in the reduction of public funds or in an increase of public charges without a corresponding reduction in other expenditure or the grant of equivalent new supply of funds, shall be inadmissible.",
 "(b) Any doubt or dispute on the admissibility of a bill shall be referred by the President of the Republic, the President of the National Assembly or by one-third of the members of the National Assembly to the Constitutional Council for a ruling.",
 "(4) The agenda shall give priority, and in the order decided by the Government, to the consideration of the government bills and private members’ bills accepted by it. The other private members’ bills admitted by the Chairmen’s conference shall be considered subsequently. Where a private members’ bill has not been considered during two successive ordinary sessions, it shall automatically be considered at the very next ordinary session.",
-"(5) Any item on the agenda shall, at the request of the Government, be treated as a matter of urgency. f"
+"(5) Any item on the agenda shall, at the request of the Government, be treated as a matter of urgency."
 ],
 "19": [
 "(1) Laws shall be passed by a simple majority of the members of the National Assembly.",
@@ -190,20 +190,22 @@
 "26": [
 "(1) Bills shall be passed by Parliament.",
 "(2) The following shall be reserved to the Legislative Power:",
-"(a) The fundamental rights, guarantees and obligations of the citizen: safeguarding individual freedom and security;",
+"(a) The fundamental rights, guarantees and obligations of the citizen:",
+"1. safeguarding individual freedom and security;",
 "2. the rules governing public freedoms;",
 "3. labour legislation, trade union legislation, rules governing social security and insurance;",
 "4. the duties and obligations of the citizen in respect of national defence requirements.",
 "(b) The status of persons and property ownership system:",
 "1. nationality, status of persons, matrimonial system, succession and gifts;",
 "2. rules governing civil and commercial obligations;",
-"3. movable and immovable property ownership system. (c) The political, administrative and judicial organization:",
+"3. movable and immovable property ownership system.",
+"(c) The political, administrative and judicial organization:",
 "1. rules governing the election of the President of the Republic and elections into the National Assembly, the Senate, Regional and Local Bodies and referendum operations;",
 "2. rules governing associations and political parties;",
 "3. the organization, functioning, powers and resources of regional and local authorities;",
 "4. general rules governing the organization of national defence;",
 "5. judicial organization and the creation of various types of courts;",
-"6. the definition oflonies and misdemeanours and the institution of penalties of all kinds, criminal procedure, civil procedure, measures of execution, amnesty.",
+"6. the definition of felonies and misdemeanours and the institution of penalties of all kinds, criminal procedure, civil procedure, measures of execution, amnesty.",
 "(d) The following financial and patrimonial matters:",
 "1. rules governing the issue of currency;",
 "2. the budget;",
@@ -228,9 +230,12 @@
 "30": [
 "(1) A bill passed by the National Assembly shall be immediately forwarded to the President of the Senate by the President of the National Assembly.",
 "(2) The President of the Senate shall, upon receiving the bill forwarded by the President of the National Assembly, submit it to the Senate for consideration.",
-"(3) Within 10 (ten) days, with effect from the date of receipt of the bill or 5 (five) days for a bill declared urgent by the Government, the Senate may: i a) Pass the bill. In which case, the President of the Senate shall return the adopted bill to the President of the National Assembly who shall forward same within 48 (forty-eight) hours to the President of the Republic for enactment.",
+"(3) Within 10 (ten) days, with effect from the date of receipt of the bill or 5 (five) days for a bill declared urgent by the Government, the Senate may:",
+"a) Pass the bill. In which case, the President of the Senate shall return the adopted bill to the President of the National Assembly who shall forward same within 48 (forty-eight) hours to the President of the Republic for enactment.",
 "b) Amend the bill. Such amendment must be approved by a simple majority of the Senators. In which case, the amended bill shall be returned to the National Assembly by the President of the Senate for reconsideration. The amendment proposed by the Senate shall be passed or rejected by a simple majority of the members of the National Assembly. The final bill adopted shall be forwarded by the President of the National Assembly to the President of the Republic for enactment.",
-"c) Reject all or part of the bill. Such rejection must be approved by an absolute majority of the Senators. In which case, the rejected bill with reasons therefor shall be returned to the National Assembly by the President of the Senate for reconsideration. O 1- The National Assembly shall, after deliberation, pass the bill by absolute majority of its members. The final bill adopted by the National Assembly shall be forwarded to the President of the Republic for enactment. 2- Where an absolute majority cannot be reached, the President of the Republic may convene a meeting of a joint commission comprising equal representation of both Houses to propose a common formulation of the provisions rejected by the Senate. The text prepared by the joint commission shall be submitted to both Houses by the President of the Republic for approval. No amendment shall be admissible, except with the approval of the President of the Republic. Where the joint commission fails to agree on a common text, or where such text is not adopted by both Houses, the President of the Republic may:",
+"c) Reject all or part of the bill. Such rejection must be approved by an absolute majority of the Senators. In which case, the rejected bill with reasons therefor shall be returned to the National Assembly by the President of the Senate for reconsideration.",
+"1- The National Assembly shall, after deliberation, pass the bill by absolute majority of its members. The final bill adopted by the National Assembly shall be forwarded to the President of the Republic for enactment.",
+"2- Where an absolute majority cannot be reached, the President of the Republic may convene a meeting of a joint commission comprising equal representation of both Houses to propose a common formulation of the provisions rejected by the Senate. The text prepared by the joint commission shall be submitted to both Houses by the President of the Republic for approval. No amendment shall be admissible, except with the approval of the President of the Republic. Where the joint commission fails to agree on a common text, or where such text is not adopted by both Houses, the President of the Republic may:",
 "- either request the National Assembly to take a final decision thereon; or",
 "- declare the government bill or private members’ bill null and void."
 ],
@@ -256,7 +261,7 @@
 "35": [
 "(1) The Parliament shall control Government action through oral or written questions and by setting up committees of inquiry with specific terms of reference.",
 "(2) The Government shall, subject to the imperatives of national defence, the security of the State or the secrecy of criminal investigation, furnish any explanations and information to Parliament.",
-"(3) During each ordinary session, a special sitting shall be set aside each week for Question Time. i"
+"(3) During each ordinary session, a special sitting shall be set aside each week for Question Time."
 ],
 "36": [
 "(1) The President of the Republic may, after consulting with the President of the Constitutional Council, the President of the National Assembly and the President of the Senate, submit to a referendum any reform bill which, although normally reserved to the Legislative Power, could have profound repercussions on the future of the Nation and national institutions. This shall apply in particular to:",
@@ -306,7 +311,7 @@
 "Where the Constitutional Council finds a provision of a treaty or of an international agreement unconstitutional, authorization to ratify and the ratification of the said treaty or agreement shall be deferred until the Constitution is amended."
 ],
 "45": [
-"Duly approved or ratified treaties and international agreements shall, following their publication, override national laws, provided the other D) party implements the said treaty or agreement."
+"Duly approved or ratified treaties and international agreements shall, following their publication, override national laws, provided the other party implements the said treaty or agreement."
 ],
 "46": [
 "The Constitutional Council shall have jurisdiction in matters pertaining to the Constitution. It shall rule on the constitutionality of laws. It shall be the organ regulating the functioning of the institutions."
@@ -314,7 +319,7 @@
 "47": [
 "(1) The Constitutional Council shall give a final ruling on:",
 "- the constitutionality of laws, treaties and international agreements;",
-"- the constitutionality of the standing orders of the National Assembly and the Senate prior to their implementation:",
+"- the constitutionality of the standing orders of the National Assembly and the Senate prior to their implementation;",
 "- conflict of powers between State institutions; between the State and the Regions, and between the Regions.",
 "(2) Matters may be referred to the Constitutional Council by the President of the Republic, the President of the National Assembly, the President of the Senate, one-third of the members of the National Assembly or one-third of the Senators. Presidents of regional executives may refer matters to the Constitutional Council whenever the interests of their Regions are at stake.",
 "(3) Laws as well as treaties and international agreements may, prior to their enactment, be referred to the Constitutional Council by the President of the Republic, the President of the National Assembly, the President of the Senate, one-third of the members of the National Assembly, one-third of the Senators, or the Presidents of regional executives pursuant to the provisions of paragraph (2) above. Enactment deadlines shall cease to lapse once an instrument has been referred to the Constitutional Council.",
@@ -356,7 +361,7 @@
 ],
 "55": [
 "(1) Regional and local authorities of the Republic shall comprise Regions and Councils. Any other such authority shall be created by law.",
-"(2) Regional and local authorities shall be public law corporate bodies. They shall have administrative and financial autonomy in the management of regional and local interests. They shall be freely administered by councils elected. under conditions laid down by law. The duty of the councils of regional and local authorities shall be to promote the economic, social, health, educational, cultural and sports development of the said authorities.",
+"(2) Regional and local authorities shall be public law corporate bodies. They shall have administrative and financial autonomy in the management of regional and local interests. They shall be freely administered by councils elected under conditions laid down by law. The duty of the councils of regional and local authorities shall be to promote the economic, social, health, educational, cultural and sports development of the said authorities.",
 "(3) The State shall exercise supervisory powers over regional and local authorities, under conditions laid down by law.",
 "(4) The State shall ensure the harmonious development of all the regional and local authorities on the basis of national solidarity, regional potentials and inter-regional balance.",
 "(5) The organization, functioning and financial regulations of regional and local authorities shall be defined by law.",
@@ -375,7 +380,7 @@
 "- divisional delegates elected by indirect universal suffrage;",
 "- representatives of traditional rulers elected by their peers.",
 "The Regional Council shall reflect the various sociological components of the Region. The system of election, number, proportion by category, rules governing ineligibility, incompatibilities and emoluments of Regional Councillors shall be laid down by law.",
-"(3) The Regional Council shall be headed by an indigene of the Region elected from among its members for the life of the Council. The President of the Regional Council shall be the executive organ of the Region. In this capacity, he shall be the interlocutor of the State’s representative. He shall be assisted by a Regional Bureau elected at the same time as himself from among the members of the Council. The Regional Bureau shall reflect the sociological components of the Region.",
+"(3) The Regional Council shall be headed by an indegene of the Region elected from among its members for the life of the Council. The President of the Regional Council shall be the executive organ of the Region. In this capacity, he shall be the interlocutor of the State’s representative. He shall be assisted by a Regional Bureau elected at the same time as himself from among the members of the Council. The Regional Bureau shall reflect the sociological components of the Region.",
 "(4) Members of Parliament of the Region shall sit in the Regional Council in an advisory capacity."
 ],
 "58": [
@@ -386,14 +391,15 @@
 "(1) The Regional Council may be suspended by the President of the Republic where such organ:",
 "- carries out activities contrary to the Constitution;",
 "- undermines the security of the State or public law and order;",
-"- endangers the State’s territorial integrity. The other cases of suspension shall be laid down by law.",
+"- endangers the State’s territorial integrity.",
+"The other cases of suspension shall be laid down by law.",
 "(2) The Regional Council may be dissolved by the President of the Republic, after consultation with the Constitutional Council in all the cases provided for under paragraph (1) above. The other cases of dissolution shall be laid down by law.",
 "(3) The automatic replacement of the said organ by the State in the cases provided for under paragraphs (1) and (2) above shall be decided by the President of the Republic.",
 "(4) The conditions of implementation of this Article shall be determined by law."
 ],
 "60": [
 "(1) The President and the Bureau of the Regional Council may be suspended by the President of the Republic where such organs:",
-"- Carry out activities contrary to the Constitution;",
+"- carry out activities contrary to the Constitution;",
 "- undermine the security of the State or public law and order;",
 "- endanger the State’s territorial integrity.",
 "The other cases of suspension shall be laid down by law.",
@@ -413,12 +419,13 @@
 "(2) Without prejudice to the provisions of this Part, the law may take into consideration the specificities of certain Regions with regard to their organization and functioning."
 ],
 "63": [
-"(1) Amendments to the Constitution may be proposed either by the President of the Republic or by Parliament. v (2) Any proposed amendment made by a member of Parliament shall be signed by at least one-third of the members of either House.",
+"(1) Amendments to the Constitution may be proposed either by the President of the Republic or by Parliament.",
+"(2) Any proposed amendment made by a member of Parliament shall be signed by at least one-third of the members of either House.",
 "(3) Parliament shall meet in congress when called upon to examine a draft or proposed amendment. The amendment shall be adopted by an absolute majority of the members of Parliament. The President of the Republic may request a second reading; in which case the amendment shall be adopted by a two-third majority of the members of Parliament.",
 "(4) The President of the Republic may decide to submit any bill to amend the Constitution to a referendum; in which case the amendment shall be adopted by a simple majority of the votes cast."
 ],
 "64": [
-"No procedure for the amendment of the Constitution affecting the republican form, unity and territorial integrity of the State and the democratic principles which govern the Republic shall be accepted."
+"No procedure for the mendment of the Constitution affecting the republican form, unity and territorial integrity of the State and the democratic principles which govern the Republic shall be accepted."
 ],
 "65": [
 "The Preamble shall be part and parcel of this Constitution."
@@ -650,5 +657,16 @@
 "(4) The organization, composition and the conditions under which matters shall be referred to it as well as the procedure applicable before the Court of Impeachment shall be laid down by law.",
 "Article 66: (new) The President of the Republic, the Vice-President, the Prime Minister, Members of Government and persons ranking as such, the President and Members of the Bureau of the National Assembly, the President and Members of the Bureau of the Senate, Members of Parliament, Senators, all holders of an elective office, Secretaries-General of Ministries and persons ranking as such, Directors of the Central Administration, General Managers of public and semi-public enterprises, Judicial and Legal Officers, administrative personnel in charge of the tax base, collection and handling of public funds, all managers of public votes and property, shall declare their assets and property at the beginning and at the end of their tenure of office. The other categories of persons to whom the provisions of this article shall apply and the conditions of implementation thereof shall be determined by law.”",
 "Section 2: This law shall be registered, published according to the procedure of urgency and inserted in the Official Gazette in English and French."
+],
+"readme_extra": [
+"Every article, the preamble and the title page were checked word by word against the page images of the scan (rendered at high resolution and compared by eye), not against a text copy. The files read as the scan reads, including the scan's own misprints, which are kept as printed: \"indegene\" in Article 57(3) and \"mendment\" in Article 64. The scan prints guillemets as << >>; the files keep them as « ». Corrections made in this check (all other articles were found identical to the scan):",
+"- preamble: \"No person may be compelled\" begins with a lower-case letter in the scan.",
+"- Article 1(7): a stray list marker (\"- charged with\") inside the sentence removed.",
+"- Articles 14(5), 18(5), 30(3), 35(3), 45, 63(1): stray characters from the text extraction removed (\"i\", \"f\", \"i\" and \"O\", \"i\", \"D)\", \"v\"); paragraph (6) of Article 14, (2) of Article 63 and the numbered sub-paragraphs 1- and 2- of Article 30(3)(c) restored to their own lines.",
+"- Article 26: item \"1.\" of (a) restored, (c) The political, administrative and judicial organization started on its own line, \"oflonies\" corrected to \"of felonies\".",
+"- Article 47(1): second indent ends with a semicolon, as in the scan, not a colon.",
+"- Article 55(2): \"elected. under\" corrected to \"elected under\".",
+"- Article 57(3) \"indigene\" and Article 64 \"amendment\" restored to the scan's \"indegene\" and \"mendment\".",
+"- Articles 59(1) and 60(1): the sentence \"The other cases of suspension ...\" is on its own line; Article 60(1) first indent begins \"carry\" (lower case)."
 ]
 }
