@@ -113,6 +113,8 @@ def main():
       'The sources are scans of the certified copies; the text was read from the page images (see tools/constitution/cameroon_en.py). '
       'Headings (PART, CHAPTER) are collected in structure.md as in ../structure.md. Reproduce: '
       '`python -X utf8 tools/constitution/cameroon_en.py --repo .`\n')
+    if data.get('readme_extra'):
+        w('README.md', (en / 'README.md').read_text(encoding='utf-8') + '\n' + '\n'.join(data['readme_extra']) + '\n')
     w('law-2008-001.md', '# Law No. 2008/001 of 14 April 2008\n' + '\n'.join(data['law2008']) + '\n')
     w('law-2026-002.md', '# Law No. 2026/002 of 14 April 2026\n' + '\n'.join(data['law2026']) + '\n')
     tool = ['tools/constitution/cameroon_en.py', 'tools/constitution/cameroon_en_data.json']

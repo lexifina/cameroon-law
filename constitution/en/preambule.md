@@ -10,7 +10,7 @@ We, the people of Cameroon, declare that the human person, without distinction a
 - every person shall have the right to settle in any place and to move about freely, subject to the statutory provisions concerning public law and order, security and tranquillity;
 - the home is inviolate. No search may be conducted except by virtue of the law;
 - the privacy of all correspondence is inviolate. No interference may be allowed except by virtue of decisions emanating from the Judicial Power;
-- No person may be compelled to do what the law does not prescribe;
+- no person may be compelled to do what the law does not prescribe;
 - no person may be prosecuted, arrested or detained, except in the cases and according to the manner determined by law;
 - the law may not have retrospective effect. No person may be judged and punished, except by virtue of a law enacted and published before the offence committed;
 - the law shall ensure the right of every person to a fair hearing before the courts;
