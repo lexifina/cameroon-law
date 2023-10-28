@@ -79,3 +79,5 @@ Constitution · 2 versions, from 2008-04-14 (latest in force: 2026-04-14) · <ht
 | Structure | [structure.md](structure.md) | 0 |  |
 
 Articles 5, 6, 7, 10, 53 and 66 as replaced by the Loi n° 2026/002 du 14 avril 2026: official text from the Presidency of the Republic (<https://www.prc.cm/fr/actualites/actes/lois/8244-loi-n-2026-002-du-14-avril-2026-modifiant-et-completant-certaines-dispositions-de-la-constitution-du-02-juin-1972-modifiee-et-completee-par-la-loi-n-96-06-du-18-janvier-1996-et-la-loi-n-2008-001-du-14-avril-2008>, PDF <https://www.prc.cm/files/46/ed/95/3a411d638294c6467ca56bd0423c61fd.pdf>, sha256 c5e9693654271ef3c50f53c945f9f99a320317805102168d472b6943df485427).
+
+- `notes.json`, key `ratified_instruments`: the United Nations human rights treaties and procedures Cameroon has ratified or accepted (OHCHR treaty body database), for the Preamble's "toutes les conventions internationales y relatives et dûment ratifiées"; written by `tools/constitution/ratifications.py`. The texts the Preamble names are under `international/`.
