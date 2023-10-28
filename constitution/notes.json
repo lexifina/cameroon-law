@@ -1,0 +1,105 @@
+{
+  "status": [],
+  "notes": [],
+  "ratified_instruments": {
+    "provision": "Préambule : « la charte africaine des droits de l'homme et des peuples et toutes les conventions internationales y relatives et dûment ratifiées »",
+    "scope": "United Nations human rights treaties and complaint procedures (OHCHR treaty body database); regional instruments not listed",
+    "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=30&Lang=FR",
+    "instruments": [
+      {
+        "instrument": "Convention contre la torture et autres peines ou traitements cruels, inhumains ou dégradants",
+        "code": "CAT",
+        "signature": "",
+        "ratification_or_accession": "19 déc. 1986 (a)",
+        "entry_into_force": "26 juin 1987",
+        "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=30&Lang=FR"
+      },
+      {
+        "instrument": "Pacte international relatif aux droits civils et politiques",
+        "code": "CCPR",
+        "signature": "",
+        "ratification_or_accession": "27 juin 1984 (a)",
+        "entry_into_force": "27 sept. 1984",
+        "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=30&Lang=FR"
+      },
+      {
+        "instrument": "Convention sur l'élimination de toutes les formes de discrimination à l'égard des femmes",
+        "code": "CEDAW",
+        "signature": "06 juin 1983",
+        "ratification_or_accession": "23 août 1994",
+        "entry_into_force": "22 sept. 1994",
+        "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=30&Lang=FR"
+      },
+      {
+        "instrument": "Convention internationale sur l'élimination de toutes les formes de discrimination raciale",
+        "code": "CERD",
+        "signature": "12 déc. 1966",
+        "ratification_or_accession": "24 juin 1971",
+        "entry_into_force": "24 juil. 1971",
+        "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=30&Lang=FR"
+      },
+      {
+        "instrument": "Pacte international relatif aux droits économiques, sociaux et culturels",
+        "code": "CESCR",
+        "signature": "",
+        "ratification_or_accession": "27 juin 1984 (a)",
+        "entry_into_force": "27 sept. 1984",
+        "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=30&Lang=FR"
+      },
+      {
+        "instrument": "Convention relative aux droits de l'enfant",
+        "code": "CRC",
+        "signature": "25 sept. 1990",
+        "ratification_or_accession": "11 janv. 1993",
+        "entry_into_force": "10 févr. 1993",
+        "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=30&Lang=FR"
+      },
+      {
+        "instrument": "Protocole facultatif à la Convention relative aux droits de l'enfant, concernant l'implication d'enfants dans les conflits armés",
+        "code": "CRC-OP-AC",
+        "signature": "05 oct. 2001",
+        "ratification_or_accession": "04 févr. 2013",
+        "entry_into_force": "04 mai 2013",
+        "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=30&Lang=FR"
+      },
+      {
+        "instrument": "Convention relative aux droits des personnes handicapées",
+        "code": "CRPD",
+        "signature": "01 oct. 2008",
+        "ratification_or_accession": "28 sept. 2023",
+        "entry_into_force": "28 oct. 2023",
+        "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=30&Lang=FR"
+      },
+      {
+        "instrument": "Procédure de plaintes individuelles sous la Convention contre la torture",
+        "code": "CAT, Art.22",
+        "accepted": "12 oct. 2000",
+        "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=30&Lang=FR"
+      },
+      {
+        "instrument": "Protocole facultatif se rapportant au Pacte international relatif aux droits civils et politiques",
+        "code": "CCPR-OP1",
+        "accepted": "27 juin 1984",
+        "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=30&Lang=FR"
+      },
+      {
+        "instrument": "Protocole facultatif à la Convention sur l'élimination de toutes les formes de discrimination à l'égard des femmes",
+        "code": "CEDAW-OP",
+        "accepted": "07 janv. 2005",
+        "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=30&Lang=FR"
+      },
+      {
+        "instrument": "Procédure d'enquête sous la Convention contre la torture",
+        "code": "CAT, Art.20",
+        "accepted": "19 déc. 1986",
+        "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=30&Lang=FR"
+      },
+      {
+        "instrument": "Procédure d'enquête sous le Protocole facultatif à la Convention sur l'élimination de toutes les formes de discrimination à l'égard des femmes",
+        "code": "CEDAW-OP, Art. 8-9",
+        "accepted": "07 janv. 2005",
+        "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=30&Lang=FR"
+      }
+    ]
+  }
+}
