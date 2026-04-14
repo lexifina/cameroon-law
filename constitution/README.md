@@ -1,6 +1,6 @@
 # Constitution de la République du Cameroun (Loi n°96/06 du 18 janvier 1996 portant révision de la Constitution du 02 juin 1972, modifiée et complétée par la loi n°2008/001 du 14 avril 2008)
 
-Constitution · 1 versions, from 2008-04-14 (latest in force: 2008-04-14) · <https://www.prc.cm/en/cameroon/constitution>
+Constitution · 2 versions, from 2008-04-14 (latest in force: 2026-04-14) · <https://www.prc.cm/en/cameroon/constitution>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -8,12 +8,12 @@ Constitution · 1 versions, from 2008-04-14 (latest in force: 2008-04-14) · <ht
 | Article 2 | [art-002.md](art-002.md) | 0 |  |
 | Article 3 | [art-003.md](art-003.md) | 0 |  |
 | Article 4 | [art-004.md](art-004.md) | 0 |  |
-| Article 5 | [art-005.md](art-005.md) | 0 |  |
-| Article 6 | [art-006.md](art-006.md) | 0 |  |
-| Article 7 | [art-007.md](art-007.md) | 0 |  |
+| Article 5 | [art-005.md](art-005.md) | 1 | 2026-04-14 |
+| Article 6 | [art-006.md](art-006.md) | 1 | 2026-04-14 |
+| Article 7 | [art-007.md](art-007.md) | 1 | 2026-04-14 |
 | Article 8 | [art-008.md](art-008.md) | 0 |  |
 | Article 9 | [art-009.md](art-009.md) | 0 |  |
-| Article 10 | [art-010.md](art-010.md) | 0 |  |
+| Article 10 | [art-010.md](art-010.md) | 1 | 2026-04-14 |
 | Article 11 | [art-011.md](art-011.md) | 0 |  |
 | Article 12 | [art-012.md](art-012.md) | 0 |  |
 | Article 13 | [art-013.md](art-013.md) | 0 |  |
@@ -56,7 +56,7 @@ Constitution · 1 versions, from 2008-04-14 (latest in force: 2008-04-14) · <ht
 | Article 50 | [art-050.md](art-050.md) | 0 |  |
 | Article 51 | [art-051.md](art-051.md) | 0 |  |
 | Article 52 | [art-052.md](art-052.md) | 0 |  |
-| Article 53 | [art-053.md](art-053.md) | 0 |  |
+| Article 53 | [art-053.md](art-053.md) | 1 | 2026-04-14 |
 | Article 54 | [art-054.md](art-054.md) | 0 |  |
 | Article 55 | [art-055.md](art-055.md) | 0 |  |
 | Article 56 | [art-056.md](art-056.md) | 0 |  |
@@ -69,7 +69,7 @@ Constitution · 1 versions, from 2008-04-14 (latest in force: 2008-04-14) · <ht
 | Article 63 | [art-063.md](art-063.md) | 0 |  |
 | Article 64 | [art-064.md](art-064.md) | 0 |  |
 | Article 65 | [art-065.md](art-065.md) | 0 |  |
-| Article 66 | [art-066.md](art-066.md) | 0 |  |
+| Article 66 | [art-066.md](art-066.md) | 1 | 2026-04-14 |
 | Article 67 | [art-067.md](art-067.md) | 0 |  |
 | Article 68 | [art-068.md](art-068.md) | 0 |  |
 | Article 69 | [art-069.md](art-069.md) | 0 |  |
@@ -77,3 +77,5 @@ Constitution · 1 versions, from 2008-04-14 (latest in force: 2008-04-14) · <ht
 | Préambule | [preambule.md](preambule.md) | 0 |  |
 | Signature | [signature.md](signature.md) | 0 |  |
 | Structure | [structure.md](structure.md) | 0 |  |
+
+Articles 5, 6, 7, 10, 53 and 66 as replaced by the Loi n° 2026/002 du 14 avril 2026: official text from the Presidency of the Republic (<https://www.prc.cm/fr/actualites/actes/lois/8244-loi-n-2026-002-du-14-avril-2026-modifiant-et-completant-certaines-dispositions-de-la-constitution-du-02-juin-1972-modifiee-et-completee-par-la-loi-n-96-06-du-18-janvier-1996-et-la-loi-n-2008-001-du-14-avril-2008>, PDF <https://www.prc.cm/files/46/ed/95/3a411d638294c6467ca56bd0423c61fd.pdf>, sha256 c5e9693654271ef3c50f53c945f9f99a320317805102168d472b6943df485427).
